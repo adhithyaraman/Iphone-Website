@@ -1,0 +1,30 @@
+.bag-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.product-card img {
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.product-card img:hover {
+  transform: scale(1.03);
+}
+
+.order-summary {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 5px 0;
+  font-size: 1.1rem;
+}

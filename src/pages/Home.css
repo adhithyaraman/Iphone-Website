@@ -1,0 +1,79 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+footer ul {
+  padding: 0;
+  list-style: none;
+}
+
+footer ul li {
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #000, #222);
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.iphone-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.iphone-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-wrapper {
+  overflow: hidden;
+  max-height: 300px;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  transition: transform 0.4s ease;
+}
+
+.iphone-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.ipad-section,
+.airpods-section {
+  background-color: #f8f9fa;
+}
+
+.ipad-section img,
+.airpods-section img {
+  transition: transform 0.4s ease;
+}
+
+.ipad-section img:hover,
+.airpods-section img:hover {
+  transform: scale(1.03);
+}
+
+footer {
+  background-color: #111;
+}
+
+footer .list-inline-item {
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+
+footer .list-inline-item:hover {
+  transform: scale(1.1);
+  color: #ddd;
+}
